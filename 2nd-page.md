@@ -1,5 +1,9 @@
 #2
 
+
+![](https://github.com/TrevorFawcett/CSIS3275_Assignment2_group3/blob/main/src/main/resources/static/images/MILESTONE.png)
+
+
 Carlos
 
 1. What was the most challenging part of this assignment? - Communicating between my team mates
